@@ -1,7 +1,7 @@
 ---
 title: "\"AI를 바르지 말고 프로세스를 다시 짜라\" - Become a $1M/yr FDE"
 date: 2026-10-03 08:05:00 +0900
-categories: [AI,  AX (AI Transformation)]
+categories: [AI,  FDE]
 mermaid: [True]
 tags: [AI,  FDE,  Claude.write]
 ---

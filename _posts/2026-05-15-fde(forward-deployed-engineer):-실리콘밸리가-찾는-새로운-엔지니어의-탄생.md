@@ -1,7 +1,7 @@
 ---
 title: "FDE(Forward Deployed Engineer): 실리콘밸리가 찾는 새로운 엔지니어의 탄생"
 date: 2026-05-15 07:20:00 +0900
-categories: [AI,  Material]
+categories: [AI,  FDE]
 mermaid: [True]
 tags: [AI,  FDE,  forward-deployed-engineer,  Claude.write]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "FDE가 답이 아닐 수 있다 — 딥마인드·xAI·TML 엔지니어 김성식과의 대화"
 date: 2026-05-15 20:00:00 +0900
-categories: [AI,  Material]
+categories: [AI,  FDE]
 mermaid: [True]
 tags: [AI,  FDE,  forward-deployed-engineer,  ai-roll-up,  AGI,  Claude.write]
 ---

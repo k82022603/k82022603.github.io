@@ -1,7 +1,7 @@
 ---
 title: "결과보다 증거를: Agentic AI 시대, \"판단하는 능력\"이 새로운 리터러시인가"
 date: 2026-09-13 20:30:00 +0900
-categories: [AI,  AI Agent]
+categories: [AI,  FDE]
 mermaid: [True]
 tags: [AI,  agentic-ai,  ai-literacy,  FDE,  ai-agent,  evidence-tracing,  execution-provenance,  Claude.write]
 ---

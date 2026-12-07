@@ -1,7 +1,7 @@
 ---
 title: "왜 대형 컨설팅 AI 프로젝트는 실패하는가 — 복잡성의 함정과 Forward Deployed Engineer 모델"
 date: 2026-07-23 20:00:00 +0900
-categories: [AI,  AX (AI Transformation)]
+categories: [AI,  FDE]
 mermaid: [True]
 tags: [AI,  Palantir,  forward-deployed-engineer,  FDE,  enterprise-AX,  Claude.write]
 ---

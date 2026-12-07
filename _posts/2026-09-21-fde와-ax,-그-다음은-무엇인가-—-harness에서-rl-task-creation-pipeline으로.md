@@ -1,7 +1,7 @@
 ---
 title: "FDE와 AX, 그 다음은 무엇인가 — Harness에서 RL Task Creation Pipeline으로"
 date: 2026-09-21 07:30:00 +0900
-categories: [AI,  AX (AI Transformation)]
+categories: [AI,  FDE]
 mermaid: [True]
 tags: [AI,  AX,  harness-engineering,  Ontology,  RL-environment,  FDE,  research-engineer,  Claude.write]
 ---
